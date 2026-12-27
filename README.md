@@ -72,10 +72,10 @@ Click an empty slot in the tavern, select a spell and choose **Learn & equip**. 
 | Thunder Clap | Cast from the ground to slow enemies closing in around you. |
 | Artic Raze | Keep enemies inside the frost field. Damage rises as they linger. |
 | Battle Cry | Rally the party within 10 m for 36% faster attacks and 18% faster movement. |
-| Call of Groot | Grow up to five treants to defend you. Recasting replaces your existing treants. |
-| Mirror Image | Clear debuffs and create up to five copies that attack the nearest enemy. Recasting replaces your copies. |
+| Call of Groot | Grow up to five treants that follow your aim and guard you. Recasting replaces your existing treants. |
+| Mirror Image | Clear debuffs and create up to five copies that use basic attacks on your target. Recasting replaces your copies. |
 
-Mint winged diamonds mark your followers. Blue shields mark your allies’ followers. Red crosses mark hostile copies.
+Aim at an enemy to direct your summons and illusions. Without a target, they resume guarding or hunting. Yellow crowns mark your followers, and their count appears below your health bar. Blue shields mark your allies’ followers. Red crosses mark hostile copies.
 
 ### Add passive effects
 
