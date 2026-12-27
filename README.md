@@ -1,10 +1,10 @@
-# [Play Samsara](https://marcusfooo.github.io/samsara/)
+# [Play Samsara](https://marcusfooo.github.io/samsara/?build=0.9.1)
 
-**Playtest 0.9 · 1–5 players · Desktop browser with WebGL 2**
+**Playtest 0.9.1 · 1–5 players · Desktop browser with WebGL 2**
 
 You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through it with a spectral sword or shoot from a distance. After the fight, decide whether to take a body or stay a spirit all the way to Reaper.
 
-[Play in your browser](https://marcusfooo.github.io/samsara/) · [Watch the trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4) · [Tavern Upgrades](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html#tavern) · [Waves & bosses](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html#waves) · [Credits](https://marcusfooo.github.io/samsara/licenses.txt)
+[Play in your browser](https://marcusfooo.github.io/samsara/?build=0.9.1) · [Watch the trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4?v=0.9.1) · [Tavern Upgrades](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html#tavern) · [Waves & bosses](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html#waves) · [Credits](https://marcusfooo.github.io/samsara/licenses.txt)
 
 ## Start a run
 
@@ -13,13 +13,17 @@ You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through i
 3. Clear the first wave with your two weapon attacks. When the victory music plays, collect loot and gather all survivors on the glowing portal at the arena center. The party returns to Waybell Tavern together, or automatically after **20 seconds**. Fallen allies revive there.
 4. Press **B** to shop. When everyone is done, gather inside the tavern gate circle and each press **G**. Stay in the circle through the three-second countdown. Solo departs immediately.
 
-## Playtest 0.9
+## Playtest 0.9.1
 
-[Watch the trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4) or [inspect all 44 motion clips](https://marcusfooo.github.io/samsara/Samsara-Rigs.html). The browser version uses joint positions sampled from Unreal Engine 5.9 sequences. Switch between the UE take and the playable rig to compare poses. Master volume starts at 35% and can be changed under Settings.
+Combat starts in first person. Click the arena to capture the mouse. Scroll out for a shoulder view or scroll all the way in to return to first person. You can also change **First-person combat** in Settings.
+
+Normal puts more pressure on the party during the first ten waves. On Hard, the five-player Siege King has less health and deals less damage. The 30-second trailer shows a five-player AI replay in Unreal Engine 5.9. The browser game uses a separate WebGL renderer.
+
+[Watch the trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4?v=0.9.1) or [inspect all 44 motion clips](https://marcusfooo.github.io/samsara/Samsara-Rigs.html). The browser version uses joint positions sampled from Unreal Engine 5.9 sequences. Switch between the UE take and the playable rig to compare poses. Master volume starts at 35% and can be changed under Settings.
 
 The first ten waves use a fixed lineup of goblins, ogres and trolls. Wave 5 features the Goblin General. Dodge his sword and shield, escape the whirlwind and move away from burning bomb circles. Wave 10 features Gorun, the Siege King. Spread out before the lodestones lock, leave the marked lanes and jump the shockwaves.
 
-Hold a sword attack to build momentum. Hold a damaging spell beyond 0.2 seconds and release to launch a guided follow-up. Its force increases with charge up to one second and decreases with distance. Summons prioritize enemies attacking you.
+Hold a sword attack to build momentum. Hold a damaging spell beyond 0.2 seconds and release to launch a guided follow-up. Its force increases with charge up to one second and decreases with distance. Aim at an enemy to direct your summons. When your crosshair is clear, they choose targets automatically.
 
 ## Playtest 0.8
 
@@ -34,7 +38,7 @@ Hold a sword attack to build momentum. Hold a damaging spell beyond 0.2 seconds 
 | Default | Action |
 | --- | --- |
 | WASD · Left Shift | Move and hold Shift to sprint. Rest to recover stamina. |
-| Mouse · wheel | Click the world to capture the cursor, aim with the crosshair and scroll to zoom. |
+| Mouse · wheel | Click to capture the mouse. Scroll out for shoulder view and fully in for first person. |
 | Left / right mouse | Hold to repeat attacks. With a sword, aim more than 20° up or down and left-click for a vertical cut. Beasts slash with their claws. |
 | Space · Left Ctrl | Rise and descend in flight. Grounded heroes can jump three times before landing. |
 | 1–6 | Cast the spell assigned to that slot. Aim Breath of Fire and the first Chain Lightning hit with the crosshair. |
@@ -138,7 +142,7 @@ Flank **Evasion** to bypass dodge, or **Plate** for full knockback. **Bone** spe
 
 ## Sound and visuals
 
-**Ember Company** plays on the opening menu. **Dawn of War** plays while the party gathers at the campfire. Listen for a wooden clock ticking down to the first wave and each party departure from the tavern. The clock follows your sound effects volume. Each of the seven active spells has its own casting sound. The [30-second trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4) blends **Bronze Vanguard** and **Weight of the Bell** over staged, in-engine fights. The trailer uses a spectator camera and edited encounters.
+**Ember Company** plays on the opening menu. **Dawn of War** plays while the party gathers at the campfire. Listen for a wooden clock ticking down to the first wave and each party departure from the tavern. The clock follows your sound effects volume. Each of the seven active spells has its own casting sound. The [30-second trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4?v=0.9.1) blends **Bronze Vanguard** and **Weight of the Bell** over staged, in-engine fights. The trailer uses a spectator camera and edited encounters.
 
 **Studio models** and **Studio sword** start enabled in Settings. Try toggling them to compare the textured and modular versions. Colored symbols identify slow, burn, poison, bash, blindness and stun.
 
