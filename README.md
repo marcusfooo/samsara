@@ -1,6 +1,6 @@
 # [Play Samsara](https://marcusfooo.github.io/samsara/)
 
-**Playtest 0.6 · 1–5 players · Desktop browser with WebGL 2**
+**Playtest 0.7 · 1–5 players · Desktop browser with WebGL 2**
 
 You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through it with a spectral sword or shoot from a distance. After the fight, decide whether to take a body or stay a spirit all the way to Reaper.
 
@@ -13,9 +13,11 @@ You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through i
 3. Clear the first wave with your two weapon attacks. When the victory music plays, collect loot and gather all survivors on the glowing portal at the arena center. The party returns to Waybell Tavern together, or automatically after **20 seconds**. Fallen allies revive there.
 4. Press **B** to shop. When everyone is done, gather inside the tavern gate circle and each press **G**. Stay in the circle through the three-second countdown. Solo departs immediately.
 
-## New in 0.6
+## New in 0.7
 
-**Studio models** and **Studio sword** start enabled in Settings. Compare them on the same character by toggling each option. The detailed models cover the Lost Soul, the four starting classes, Direwolf and Serpent. Evolved forms, tiny swarms and other monster families keep their own modular designs.
+**Studio models** and **Studio sword** start enabled in Settings. Compare them on the same character by toggling each option. All 66 player forms and five monster families use shared textured bodies. Watch the head lead the shoulders into a turn, the feet plant before a dash and the wings bank in flight. Small swarms use lighter models.
+
+The host chooses one shared track for the party. Regular waves cycle through five themes, starting with the Lost Soul and then favoring the party’s races. Boss waves have their own score. Volume controls remain local. Colored symbols beside the health bars identify slow, burn, poison, bash, blindness and stun.
 
 Mint wings mark your followers. Blue shields mark allied followers, and red crosses identify hostile copies. Watch the reinforcements timer. A quiet arena can still have another pack due. The boss trailer uses staged AI fights with accelerated spell openings and adjusted health for the edit.
 

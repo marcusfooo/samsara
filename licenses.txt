@@ -1,6 +1,6 @@
-Samsara 0.6 includes original four-view character and creature concepts made with OpenAI ImageGen, a project-designed modular sword, and textured meshes generated with Tripo Studio Smart Mesh. Studio models use custom runtime rigs and motion. All other hero and creature bodies use project-authored modular geometry.
+Samsara 0.7 includes original four-view character and creature concepts made with OpenAI ImageGen, a project-designed modular sword, and textured meshes generated with Tripo Studio Smart Mesh. Studio models use custom runtime rigs and motion. All other hero and creature bodies use project-authored modular geometry.
 
-Original music for Samsara, generated with OpenAI Sound. The Waybell (tavern), Bells at a Sprint (combat), Black Bell (boss), and Gold in the Ash (wave clear). Soulfall is an original arrival effect generated with OpenAI Sound.
+Original music for Samsara, generated with OpenAI Sound. The Waybell (tavern), and Gold in the Ash (wave clear). Soulfall is an original arrival effect generated with OpenAI Sound.
 
 Samsara voice and ambience credits
 
@@ -83,6 +83,40 @@ pitch-shift, layer, crossfade, fade, pan and vary the gain of each recording.
 The tavern combines separate crowd and fireplace loops. Goblin chatter plays
 alongside real water bubbles. Other action effects use original synthesis.
 No endorsement by the contributors is implied.
+
+Original Samsara score created with Eleven Music v2.5
+camp.mp3 — Ember Company
+soul.mp3 — Luminous Pursuit
+human.mp3 — Bronze Vanguard
+beast.mp3 — Hide and Horn
+elf.mp3 — Briarwind
+undead.mp3 — Marrow Procession
+warden.mp3 — Weight of the Bell
+
+Original ElevenLabs Sound Effects v2 takes for Samsara
+foley/fx-blade.mp3
+foley/fx-claw.mp3
+foley/fx-bow.mp3
+foley/fx-giant.mp3
+foley/fx-shell.mp3
+foley/fx-fire.mp3
+foley/fx-tide.mp3
+foley/fx-thunder.mp3
+foley/fx-wings.mp3
+foley/fx-scarab.mp3
+foley/fx-wolf.mp3
+foley/fx-wyrm.mp3
+foley/fx-vampire.mp3
+foley/fx-spirit.mp3
+foley/fx-evolve.mp3
+foley/fx-stone.mp3
+foley/fx-bear.mp3
+foley/fx-bell.mp3
+foley/fx-battle.mp3
+foley/fx-death.mp3
+foley/fx-groan.mp3
+foley/fx-elven.mp3
+Edited, normalized and mixed locally. No remote API, keys or generation jobs are required for playback.
 
 
 three
