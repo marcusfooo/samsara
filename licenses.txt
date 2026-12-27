@@ -1,11 +1,86 @@
-Samsara field recordings
-Giant panda twittering by Mizunoryu (2009), released into the public domain by its author.
-https://commons.wikimedia.org/wiki/File:Giant_panda_twittering.ogg
-Pig grunt by Erdie (recorded on a farm for an MMORPG), Creative Commons Attribution 3.0 Unported.
+Original music for Samsara, generated with OpenAI Sound. The Waybell (tavern) and Bells at a Sprint (combat).
+
+Samsara voice and ambience credits
+
+Attribution required
+
+Pig_grunt_-_Erdie.ogg
+Pig grunt by Erdie, recorded on a farm for an MMORPG.
+Creative Commons Attribution 3.0 Unported
 https://commons.wikimedia.org/wiki/File:Pig_grunt_-_Erdie.ogg
 https://freesound.org/people/Erdie/sounds/44274/
 https://creativecommons.org/licenses/by/3.0/
-The Ogg files are unchanged. Samsara plays shortened excerpts with changes to pitch, gain and stereo position alongside original synthesized effects. No endorsement implied.
+
+Public domain by author release
+
+Giant_panda_twittering.ogg
+Giant panda twittering by Mizunoryu (2009), released into the public domain by its author.
+https://commons.wikimedia.org/wiki/File:Giant_panda_twittering.ogg
+
+water.mp3
+Water bubbles chortling by stephan, via PDSounds
+https://commons.wikimedia.org/wiki/File:Water_bubbles_chortling.ogg
+
+laugh.mp3
+Laughter and clearing voice by ezwa, via PDSounds
+https://commons.wikimedia.org/wiki/File:Laughter_and_clearing_voice.ogg
+
+CC0 1.0 Universal Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+crowd.mp3
+Cafe ambiance by Marble Toast
+https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg
+
+fire.mp3
+Fireplace Fire Crackling by RyanKingArt
+https://freesound.org/people/RyanKingArt/sounds/717579/
+
+hum.mp3, question.mp3 and nod.mp3
+Hmms various 1.wav by esperar
+https://freesound.org/people/esperar/sounds/170767/
+
+welcome.mp3
+Hmmmm! (Male) by GotSka81
+https://freesound.org/people/GotSka81/sounds/275808/
+
+grunt.mp3, effort.mp3 and strike.mp3
+Voice_Male_Attack_Mono.wav by Nox_Sound
+https://freesound.org/people/Nox_Sound/sounds/474651/
+
+cackle.mp3
+Cartoon Laugh by JohnsonBrandEditing
+https://commons.wikimedia.org/wiki/File:Cartoon_Laugh.ogg
+https://freesound.org/people/JohnsonBrandEditing/sounds/173933/
+
+goblin.mp3, gobble.mp3 and gargle.mp3
+GOBLIN CHATTER by mrgroblin
+https://freesound.org/people/mrgroblin/sounds/795470/
+
+snarl.mp3
+Dog growl.wav by strongbot
+https://freesound.org/people/strongbot/sounds/266897/
+
+hawk.mp3
+red-tailed-hawk.wav by 1888software
+https://freesound.org/people/1888software/sounds/575524/
+
+serpent.mp3
+hiss.wav by Reitanna
+https://freesound.org/people/Reitanna/sounds/241562/
+
+clicks.mp3
+Snake Tongue Hiss.WAV by bowlingballout
+https://freesound.org/people/bowlingballout/sounds/678971/
+
+Edits and playback
+
+The two Ogg files are unchanged. The MP3 files are short mono excerpts,
+filtered, level-adjusted, faded and encoded at 24 kHz. Playback may shorten,
+pitch-shift, layer, crossfade, fade, pan and vary the gain of each recording.
+The tavern combines separate crowd and fireplace loops. Goblin chatter plays
+alongside real water bubbles. Other action effects use original synthesis.
+No endorsement by the contributors is implied.
 
 
 three

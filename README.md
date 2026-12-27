@@ -1,21 +1,42 @@
 # [Play Samsara](https://marcusfooo.github.io/samsara/)
 
-A cooperative fantasy arena for one to five players. Choose a Human, Beast or Elf, build a loadout in Waybell Tavern, then survive the arena. Each fifth wave brings the Bellkeeper. On every tenth wave the bell calls a Fairy King, Ice Elf, Poisoned Mushroom or Troot.
+A cooperative fantasy arena for one to five players. Choose a Human, Beast, Elf or Undead hero, build a loadout in Waybell Tavern, then survive the arena. Each fifth wave brings the Bellkeeper. On every tenth wave the bell calls a Fairy King, Ice Elf, Poisoned Mushroom or Troot.
 
-**[Play in your browser](https://marcusfooo.github.io/samsara/) · [Browse race paths and spells](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html) · [Credits](https://marcusfooo.github.io/samsara/licenses.txt)**
+**[Play in your browser](https://marcusfooo.github.io/samsara/) · [Watch the trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4) · [Tavern Upgrades](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html#tavern) · [Waves and bosses](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html#waves) · [Credits](https://marcusfooo.github.io/samsara/licenses.txt)**
 
 ## Start a party
 
-1. Open the game in a desktop browser with WebGL 2. Choose a name and character, then select **Host game → Create room**.
+1. Open the game in a desktop browser with WebGL 2. Choose a name and character, then select **Host game**. Choose difficulty, optional weather and friendly fire before creating a room. Friendly fire starts off. Enabling it lets direct attacks deal 35% base damage to allies.
 2. Share this page and the eight-character room code privately. Friends choose **Join as player**. Everyone should join before the first scout purchase or ready check.
-3. Press **B** in the tavern. For a fast start, try **Passives → Witchlight** for 8 orbs, then add **Orbiting Embers**. These fire automatically while you move and aim.
+3. Press **B** in the tavern. For a fast start, try **Tikka → Automatic → Witchlight** for 8 orbs, then add **Orbiting Embers**. These fire automatically while you move and aim.
 4. Gather inside the glowing portal circle. Everyone presses **G**. Leave red crosshairs before artillery lands and sidestep sliding enemies.
 
-Use WASD to move, click to capture the mouse, hold either mouse button to attack, and press Space to jump. Use Q E R F and 1 2 for purchased spells. Hold the assigned key for Storm Thread. Press C in the tavern to reveal the next wave for everyone. Esc releases the mouse and opens the menu.
+Use **WASD** to move and click to capture the mouse. Hold either mouse button to attack. Press **Space** up to three times to jump. Flying heroes ascend with **Space** and descend with **Ctrl**. Use **1–6** for purchased spells, **Z/X** for ultimates, **F** to pick up loot and hold **Tab** for party status. Aim your spells manually. Hold Storm Thread to channel. **Esc** releases the mouse and opens the menu.
+
+Talk to merchants with **E** or choose them from **B**. Press **C** and buy Kestrel’s 8-orb scroll once to show the next wave to everyone. Visit Elderwick at levels 3, 6 and 10 to evolve. Changing forms refunds every rank of an incompatible purchase.
+
+## Beat the clock
+
+The party has **3 minutes** for regular waves and **5 minutes** for bosses. Every 5 seconds in overtime, Karma takes 1%, 2%, 4%, 8% and then twice as much again from each survivor’s maximum HP. Clear the pack to stop it. Allies return on wave clear. A full wipe ends the run.
+
+A day passes in **96 seconds**. Orlo’s Solar Giant grows toward noon and Lunar Giant peaks at midnight. At rank 5 each peaks at +60% spell power and +30% body size. At night, mana recovers 20% faster. Weather can heal, restore mana or slow you. In a sandstorm, run to the central shelter.
+
+## Choose your targets
+
+| Wave | Priority |
+| --- | --- |
+| Army | Get past the front line to silence the artillery. |
+| Swarm | Keep moving and thin the crowd with area attacks. |
+| Megaunit | Separate the oversized sentinel from its escorts. |
+| Mirror | Focus down hostile copies of the party and their spells. |
+| Egg | Break the glowing shells before their countdowns end. |
+| Boss | Jump over the shock ring, evade the slam and strike during recovery. |
+
+**Wave 30** is the last regular milestone. From wave 31 onward, even the supporting enemies become crowned minibosses. Endless play rotates between Frenzy, Fortress and Horde every five waves. The run continues until a full wipe.
 
 ## Read the pack
 
-The five creature shapes can each roll ten fighting styles. A full group of ten includes one of each. The scout scroll lists the mix before you enter.
+The five creature shapes can each roll ten fighting styles. A full Army squad of ten includes one of each. The scout scroll lists the mix before you enter. Enemy spellcasting starts on wave 3. Watch for Rush lanes and Fire Breath cones. Starting on wave 8, interrupt summoners before their sigils close. Enemy summons give no loot. You can adjust shake, particle density, music and effects independently in Settings.
 
 | Enemy | What to watch for | Counter |
 | --- | --- | --- |
