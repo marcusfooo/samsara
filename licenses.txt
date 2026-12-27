@@ -1,4 +1,4 @@
-Samsara 0.8 includes original four-view character and creature concepts made with OpenAI ImageGen, a project-designed modular sword, and textured meshes generated with Tripo Studio Smart Mesh. Studio models use custom runtime rigs and motion. All other hero and creature bodies use project-authored modular geometry.
+Samsara 0.9 includes original four-view character and creature concepts made with OpenAI ImageGen, a project-designed modular sword, and textured meshes generated with Tripo Studio Smart Mesh. Studio models use custom runtime rigs and motion. All other hero and creature bodies use project-authored modular geometry.
 
 Original music for Samsara, generated with OpenAI Sound. The Waybell (tavern), and Gold in the Ash (wave clear). Soulfall is an original arrival effect generated with OpenAI Sound.
 
@@ -161,6 +161,28 @@ fx-snowfire.mp3 - Snow fire
 fx-warcall.mp3 - Oath shout
 
 Dawn of War (dawn.mp3) - user-supplied waiting room and boss music, volume adjusted and encoded for web playback.
+
+Original combat foley for Samsara generated with ElevenLabs Sound Effects v2.
+foley/fx-razor.mp3 - Sword edge I
+foley/fx-razorb.mp3 - Sword edge II
+foley/fx-slice.mp3 - Leather cut I
+foley/fx-sliceb.mp3 - Leather cut II
+foley/fx-brunt.mp3 - Heavy body blow I
+foley/fx-bruntb.mp3 - Heavy body blow II
+foley/fx-plate.mp3 - Armor glance I
+foley/fx-plateb.mp3 - Armor glance II
+foley/fx-cinders.mp3 - Kindling catch I
+foley/fx-cindersb.mp3 - Kindling catch II
+foley/fx-detonate.mp3 - Fireball detonation I
+foley/fx-detonateb.mp3 - Fireball detonation II
+foley/fx-flurry.mp3 - Blade flick I
+foley/fx-flurryb.mp3 - Blade flick II
+foley/fx-harvest.mp3 - Orb catch I
+foley/fx-harvestb.mp3 - Orb catch II
+foley/fx-timber.mp3 - Timber split I
+foley/fx-timberb.mp3 - Timber split II
+foley/fx-marrow.mp3 - Bone break I
+foley/fx-marrowb.mp3 - Bone break II
 
 
 three

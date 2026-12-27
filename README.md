@@ -1,6 +1,6 @@
 # [Play Samsara](https://marcusfooo.github.io/samsara/)
 
-**Playtest 0.8 · 1–5 players · Desktop browser with WebGL 2**
+**Playtest 0.9 · 1–5 players · Desktop browser with WebGL 2**
 
 You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through it with a spectral sword or shoot from a distance. After the fight, decide whether to take a body or stay a spirit all the way to Reaper.
 
@@ -13,7 +13,15 @@ You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through i
 3. Clear the first wave with your two weapon attacks. When the victory music plays, collect loot and gather all survivors on the glowing portal at the arena center. The party returns to Waybell Tavern together, or automatically after **20 seconds**. Fallen allies revive there.
 4. Press **B** to shop. When everyone is done, gather inside the tavern gate circle and each press **G**. Stay in the circle through the three-second countdown. Solo departs immediately.
 
-## New in 0.8
+## Playtest 0.9
+
+[Watch the trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4) or [inspect all 44 motion clips](https://marcusfooo.github.io/samsara/Samsara-Rigs.html). The browser version uses joint positions sampled from Unreal Engine 5.9 sequences. Switch between the UE take and the playable rig to compare poses. Master volume starts at 35% and can be changed under Settings.
+
+The first ten waves use a fixed lineup of goblins, ogres and trolls. Wave 5 features the Goblin General. Dodge his sword and shield, escape the whirlwind and move away from burning bomb circles. Wave 10 features Gorun, the Siege King. Spread out before the lodestones lock, leave the marked lanes and jump the shockwaves.
+
+Hold a sword attack to build momentum. Hold a damaging spell beyond 0.2 seconds and release to launch a guided follow-up. Its force increases with charge up to one second and decreases with distance. Summons prioritize enemies attacking you.
+
+## Playtest 0.8
 
 **Pick six spells from seven.** Bring a friend back from the brink with a timely distraction. Cast Mirror Image to clear your own debuffs, then let your copies fight while you revive your teammate. If your party needs more damage, summon treants with Call of Groot and follow up with Battle Cry. It speeds up nearby allies and summons for six seconds.
 
@@ -101,7 +109,7 @@ Half the orb reward goes straight to the party. After 0.35 seconds the rest flie
 | Egg | Break the shells before they hatch. |
 | Boss | Jump the expanding ring, evade the slam and strike after the shell drops. |
 
-Every fifth wave brings a **Bellkeeper**. Every tenth wave it takes the form of Fairy King, Ice Elf, Poisoned Mushroom or Troot. **Dawn of War** plays on the first boss wave (5) and alternates with **Weight of the Bell** (10, 20, 30 and so on). **Gold in the Ash** plays on victory. Music and sound effects have separate volume controls.
+Every fifth wave brings a **mini-boss**. A **grand boss** takes its place every tenth wave. From wave 20 onward, every tenth wave features an Elf rival. **Dawn of War** plays on the first boss wave (5) and alternates with **Weight of the Bell** (10, 20, 30 and so on). **Gold in the Ash** plays on victory. Music and sound effects have separate volume controls.
 
 A gold diamond marks each boss weak point. Hits roll ±8%. A precise weak-point hit gets a 1.5× multiplier. Watch for diagonal faults, a returning thunder arc and the uninterruptible meteor dance. During Plague Pact, stay 4 m apart and move within 8 m of the boss to avoid the inward wave. Ground spells hit harder toward the center and repeated exposure builds damage.
 
