@@ -1,6 +1,6 @@
 # [Play Samsara](https://marcusfooo.github.io/samsara/)
 
-**Playtest 0.5 · 1–5 players · Desktop browser with WebGL 2**
+**Playtest 0.5.1 · 1–5 players · Desktop browser with WebGL 2**
 
 You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through it with a spectral sword or shoot from a distance. After the fight, decide whether to take a body or stay a spirit all the way to Reaper.
 
@@ -19,7 +19,7 @@ You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through i
 | --- | --- |
 | WASD · Left Shift | Move and hold Shift to sprint. Rest to recover stamina. |
 | Mouse · wheel | Click the world to capture the cursor, aim with the crosshair and scroll to zoom. |
-| Left / right mouse | Hold to repeat your two weapon attacks. |
+| Left / right mouse | Hold to repeat attacks. With a sword, aim more than 20° up or down and left-click for a vertical cut. Beasts slash with their claws. |
 | Space · Left Ctrl | Rise and descend in flight. Grounded heroes can jump three times before landing. |
 | 1–6 · Z / X | Cast six basic spells and two ultimates. Hold and steer Storm Thread. |
 | F · Tab | Grab nearby loot immediately. Hold Tab for party status. |
