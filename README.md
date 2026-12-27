@@ -101,7 +101,7 @@ Half the orb reward goes straight to the party. After 0.35 seconds the rest flie
 | Egg | Break the shells before they hatch. |
 | Boss | Jump the expanding ring, evade the slam and strike after the shell drops. |
 
-Every fifth wave brings a **Bellkeeper**. Every tenth wave it takes the form of Fairy King, Ice Elf, Poisoned Mushroom or Troot. Listen for **Weight of the Bell** on boss waves and **Gold in the Ash** on victory. Music and sound effects have separate volume controls.
+Every fifth wave brings a **Bellkeeper**. Every tenth wave it takes the form of Fairy King, Ice Elf, Poisoned Mushroom or Troot. **Dawn of War** plays on the first boss wave (5) and alternates with **Weight of the Bell** (10, 20, 30 and so on). **Gold in the Ash** plays on victory. Music and sound effects have separate volume controls.
 
 A gold diamond marks each boss weak point. Hits roll ±8%. A precise weak-point hit gets a 1.5× multiplier. Watch for diagonal faults, a returning thunder arc and the uninterruptible meteor dance. During Plague Pact, stay 4 m apart and move within 8 m of the boss to avoid the inward wave. Ground spells hit harder toward the center and repeated exposure builds damage.
 
