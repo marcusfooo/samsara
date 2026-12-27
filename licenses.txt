@@ -1,4 +1,4 @@
-Samsara 0.7 includes original four-view character and creature concepts made with OpenAI ImageGen, a project-designed modular sword, and textured meshes generated with Tripo Studio Smart Mesh. Studio models use custom runtime rigs and motion. All other hero and creature bodies use project-authored modular geometry.
+Samsara 0.8 includes original four-view character and creature concepts made with OpenAI ImageGen, a project-designed modular sword, and textured meshes generated with Tripo Studio Smart Mesh. Studio models use custom runtime rigs and motion. All other hero and creature bodies use project-authored modular geometry.
 
 Original music for Samsara, generated with OpenAI Sound. The Waybell (tavern), and Gold in the Ash (wave clear). Soulfall is an original arrival effect generated with OpenAI Sound.
 
@@ -117,6 +117,50 @@ foley/fx-death.mp3
 foley/fx-groan.mp3
 foley/fx-elven.mp3
 Edited, normalized and mixed locally. No remote API, keys or generation jobs are required for playback.
+
+Original combat recordings for Samsara 0.8
+ElevenLabs Sound Effects v2. Game playback combines the following takes with generated transients, motion and surface responses.
+foley/fx-shwing.mp3 / Singing edge
+foley/fx-parry.mp3 / Steel clash
+foley/fx-rend.mp3 / Slicing contact
+foley/fx-crush.mp3 / Blunt impact
+foley/fx-bone.mp3 / Bone fracture
+foley/fx-twang.mp3 / Bowstring
+foley/fx-pistol.mp3 / Flintlock report
+foley/fx-breech.mp3 / Pistol mechanism
+foley/fx-puncture.mp3 / Arrow strike
+foley/fx-ward.mp3 / Barrier fracture
+foley/fx-ghost.mp3 / Phantom steel
+foley/fx-singe.mp3 / Kindling
+foley/fx-inferno.mp3 / Fire impact
+foley/fx-flame.mp3 / Rolling flame
+foley/fx-frost.mp3 / Ice fracture
+foley/fx-zap.mp3 / Arc discharge
+foley/fx-acid.mp3 / Venom splash
+foley/fx-burrow.mp3 / Underground rush
+foley/fx-spike.mp3 / Stone spike
+foley/fx-whizz.mp3 / Arrow pass
+foley/fx-bullet.mp3 / Ballistic pass
+foley/fx-warrior.mp3 / Warrior rally
+foley/fx-wail.mp3 / Spirit release
+foley/fx-fall.mp3 / Archer collapse
+foley/fx-roar.mp3 / Beast challenge
+foley/fx-hurt.mp3 / Hit reaction
+foley/fx-boot.mp3 / Leather step
+foley/fx-sand.mp3 / Sand skid
+foley/fx-coin.mp3 / Coin exchange
+foley/fx-portal.mp3 / Gate crossing
+
+Original cast effects for Samsara 0.8 generated with ElevenLabs Sound Effects v2.
+fx-roots.mp3 - Sap and sinew
+fx-glassveil.mp3 - Prism double
+fx-exhale.mp3 - Forge breath
+fx-sparkline.mp3 - Forking current
+fx-stormheel.mp3 - Storm heel
+fx-snowfire.mp3 - Snow fire
+fx-warcall.mp3 - Oath shout
+
+Dawn of War (dawn.mp3) - user-supplied waiting room music, volume adjusted and encoded for web playback.
 
 
 three

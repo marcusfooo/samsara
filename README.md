@@ -1,6 +1,6 @@
 # [Play Samsara](https://marcusfooo.github.io/samsara/)
 
-**Playtest 0.7 · 1–5 players · Desktop browser with WebGL 2**
+**Playtest 0.8 · 1–5 players · Desktop browser with WebGL 2**
 
 You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through it with a spectral sword or shoot from a distance. After the fight, decide whether to take a body or stay a spirit all the way to Reaper.
 
@@ -13,13 +13,13 @@ You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through i
 3. Clear the first wave with your two weapon attacks. When the victory music plays, collect loot and gather all survivors on the glowing portal at the arena center. The party returns to Waybell Tavern together, or automatically after **20 seconds**. Fallen allies revive there.
 4. Press **B** to shop. When everyone is done, gather inside the tavern gate circle and each press **G**. Stay in the circle through the three-second countdown. Solo departs immediately.
 
-## New in 0.7
+## New in 0.8
 
-**Studio models** and **Studio sword** start enabled in Settings. Compare them on the same character by toggling each option. All 66 player forms and five monster families use shared textured bodies. Watch the head lead the shoulders into a turn, the feet plant before a dash and the wings bank in flight. Small swarms use lighter models.
+**Pick six spells from seven.** Bring a friend back from the brink with a timely distraction. Cast Mirror Image to clear your own debuffs, then let your copies fight while you revive your teammate. If your party needs more damage, summon treants with Call of Groot and follow up with Battle Cry. It speeds up nearby allies and summons for six seconds.
 
-The host chooses one shared track for the party. Regular waves cycle through five themes, starting with the Lost Soul and then favoring the party’s races. Boss waves have their own score. Volume controls remain local. Colored symbols beside the health bars identify slow, burn, poison, bash, blindness and stun.
+**Build around your weapon.** Rime sells six attack modifiers and two passive auras. Watch the counters under your health bar for Zealot stacks, Multishot recovery and active allies. The hotbar shows mana costs and cooldowns. In the tavern, hover over an equipped spell for its rank and effect.
 
-Mint wings mark your followers. Blue shields mark allied followers, and red crosses identify hostile copies. Watch the reinforcements timer. A quiet arena can still have another pack due. The boss trailer uses staged AI fights with accelerated spell openings and adjusted health for the edit.
+**Returning players** keep their form, equipment, attributes and Twin Echo ranks when a supported older save loads. Retired spells and passives refund the orbs paid for them. Visit Rime to fill your six slots.
 
 ## Controls
 
@@ -29,7 +29,7 @@ Mint wings mark your followers. Blue shields mark allied followers, and red cros
 | Mouse · wheel | Click the world to capture the cursor, aim with the crosshair and scroll to zoom. |
 | Left / right mouse | Hold to repeat attacks. With a sword, aim more than 20° up or down and left-click for a vertical cut. Beasts slash with their claws. |
 | Space · Left Ctrl | Rise and descend in flight. Grounded heroes can jump three times before landing. |
-| 1–6 · Z / X | Cast six basic spells and two ultimates. Hold and steer Storm Thread. |
+| 1–6 | Cast the spell assigned to that slot. Aim Breath of Fire and the first Chain Lightning hit with the crosshair. |
 | F · Tab | Grab nearby loot immediately. Hold Tab for party status. |
 | B · E | Open Tavern Upgrades or talk to a merchant nearby. |
 | C · T | Open the scout counter or challenge your mirror once per wave. |
@@ -40,22 +40,42 @@ Mint wings mark your followers. Blue shields mark allied followers, and red cros
 
 Chain three or four melee strikes to land a critical finisher. As an Elf, hold right mouse for a stronger, faster arrow. Release early for a quick shot or keep holding for repeated full draws. Against serpents, circle behind the head and aim at the glowing tail bulb.
 
-In **Settings**, select a binding and press a key. If that key is in use, the bindings swap. Before readying up in the tavern, use **Move** to rearrange learned spells for free within the same slot type. Online matches continue while menus are open.
+In **Settings**, select a binding and press a key. If that key is in use, the bindings swap. Before readying up in the tavern, use **Move** to rearrange learned spells for free. Online matches continue while menus are open.
 
 ## Build your hero
 
 | Merchant | What to try |
 | --- | --- |
 | Cinder, the ember spirit | Choose a class, spend race XP on evolution or fight your mirror for 18 orbs in 45 seconds. |
-| Rime, the wizard | Learn attacks, infusions, mobility, summons, healing, buffs and ultimates. Healing Wave travels through allies and also heals you. |
-| Dr. Stitch | Improve your class weapons, chestplate, wings and seven attributes. |
-| Tikka | Buy automatic attacks, talents, auras and weapon effects. One **8-orb scout scroll** reveals the next wave to the entire party. |
+| Rime, the wizard | Choose **Active spells**, **Summons**, **Attack modifiers** or **Auras**. |
+| Dr. Stitch | Improve your class weapons, chestplate, wings and seven attributes. Buy **Twin Echo** under Equipment for extra weapon strikes or shots. |
+| Tikka | Spend **8 orbs** on a scout scroll to reveal the next wave to the entire party. One purchase covers everyone. |
 
-Start with **Tikka → Auto attacks → Witchlight** for 8 orbs if you want help while dodging. For a spell, click a tavern hotbar slot or browse Rime’s categories. Pick the spell and a key, then **Learn & equip**. Buying it again upgrades it through rank 5. Passives take no slots. Replacing a learned spell costs its invested orbs. Changing class or evolving refunds incompatible purchases in full.
+You start with **38 orbs**. After your first win, try **Rime → Active spells → Thunder Clap** for 20 orbs. It slows nearby grounded enemies. For a ranged build, **Rime → Attack modifiers → Multishot** costs 29 orbs and splits your aimed shot toward additional targets in front of you.
 
-Aim **Carrion Swarm** through a crowd. Its piercing bats can each pass through several enemies. **Flame Wheel** sends two growing fireballs spiraling from your casting point for 2.8 seconds. Each spell can hit a given enemy once per cast. Carrion Swarm respects friendly fire. Flame Wheel leaves allies safe.
+### Fill your six spell slots
 
-For a late-game build, try **Tikka → Talents & auras → Twin Echo**. The first rank costs 150 orbs. Each rank adds one rapid repeat to a strike, volley, damaging spell or heal at your original aim, up to ten. You pay the mana and cooldown once. Summon spells gain up to six extra creatures.
+Click an empty slot in the tavern, select a spell and choose **Learn & equip**. You can also browse Rime’s stock and pick a slot before buying. Repeat a purchase to upgrade it. Battle Cry has one rank. The other six spells have five. Replacing a spell forfeits its cost.
+
+| Spell | When to use it |
+| --- | --- |
+| Breath of Fire | Sweep a cone through a pack to set it burning for three seconds. |
+| Chain Lightning | Line up a first hit on a clustered group. Each jump hits a different foe harder. |
+| Thunder Clap | Cast from the ground to slow enemies closing in around you. |
+| Artic Raze | Keep enemies inside the frost field. Damage rises as they linger. |
+| Battle Cry | Rally the party within 10 m for 36% faster attacks and 18% faster movement. |
+| Call of Groot | Grow up to five treants to defend you. Recasting replaces your existing treants. |
+| Mirror Image | Clear debuffs and create up to five copies that attack the nearest enemy. Recasting replaces your copies. |
+
+Mint winged diamonds mark your followers. Blue shields mark your allies’ followers. Red crosses mark hostile copies.
+
+### Add passive effects
+
+Modifiers and auras use no spell slots. **Multishot** applies to ranged attacks and **Cleaving Attack** splashes melee damage. **Backstab** rewards rear hits. **Pummeling Strike** can stun. **Zealot** builds critical chance over ten stacks, which expire after two seconds without another hit. **Feast** adds damage and healing based on enemy maximum HP, with a cap per hit. Feast has four ranks. The other five modifiers have five.
+
+**Vampiric Aura** heals nearby allies and summons from melee damage they deal. **Thorns Aura** returns part of the melee damage players take. Both reach rank five. Only the strongest copy of each aura applies.
+
+**Dr. Stitch → Equipment → Twin Echo** starts at 150 orbs. Each of ten ranks adds one repeat to your weapon attack, 1/30 second apart, keeping your original aim. Class changes and evolutions refund incompatible purchases in full. The [Field Catalogue](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html) shows every rank, price and weapon restriction.
 
 ### Choose before clearing wave 5
 
@@ -66,7 +86,7 @@ For a late-game build, try **Tikka → Talents & auras → Twin Echo**. The firs
 
 The arena has a **32 m radius** and a **7 m flight ceiling**. Grassland boosts summon speed and damage by 35%. Desert slows movement by 20%. On Ice, turn early to allow for drift. Mud slows grounded movement by 22%. Citadel has normal footing.
 
-A full day takes 96 seconds. Night grants 20% faster mana recovery. Tikka’s Solar Giant peaks at noon and Lunar Giant at midnight. Optional weather brings healing sunshowers, mana-restoring rain, slowing snow or damaging sandstorms. Shelter within 5 m of center in a sandstorm.
+A full day takes 96 seconds. Night grants 20% faster mana recovery. Optional weather brings healing sunshowers, mana-restoring rain, slowing snow or damaging sandstorms. Shelter within 5 m of center in a sandstorm.
 
 Half the orb reward goes straight to the party. After 0.35 seconds the rest flies to the nearest surviving player. Walk over red and blue vials to restore up to 25% of maximum health or mana. The nearest eligible hero can press **F** within 1.7 m to collect immediately. Unclaimed orbs split evenly when the party returns.
 
@@ -81,7 +101,7 @@ Half the orb reward goes straight to the party. After 0.35 seconds the rest flie
 | Egg | Break the shells before they hatch. |
 | Boss | Jump the expanding ring, evade the slam and strike after the shell drops. |
 
-Every fifth wave brings a **Bellkeeper**. Every tenth wave it takes the form of Fairy King, Ice Elf, Poisoned Mushroom or Troot. Listen for **Black Bell** on boss waves and **Gold in the Ash** on victory. Music and sound effects have separate volume controls.
+Every fifth wave brings a **Bellkeeper**. Every tenth wave it takes the form of Fairy King, Ice Elf, Poisoned Mushroom or Troot. Listen for **Weight of the Bell** on boss waves and **Gold in the Ash** on victory. Music and sound effects have separate volume controls.
 
 A gold diamond marks each boss weak point. Hits roll ±8%. A precise weak-point hit gets a 1.5× multiplier. Watch for diagonal faults, a returning thunder arc and the uninterruptible meteor dance. During Plague Pact, stay 4 m apart and move within 8 m of the boss to avoid the inward wave. Ground spells hit harder toward the center and repeated exposure builds damage.
 
@@ -108,10 +128,16 @@ Five monster families draw from ten fighting styles. The scout scroll lists the 
 
 Flank **Evasion** to bypass dodge, or **Plate** for full knockback. **Bone** speeds up below half health. Hit a casting **Ward** with a weapon for 20% extra damage.
 
+## Sound and visuals
+
+**Ember Company** plays on the opening menu. **Dawn of War** plays while the party gathers at the campfire. Listen for a wooden clock ticking down to the first wave and each party departure from the tavern. The clock follows your sound effects volume. Each of the seven active spells has its own casting sound. The [30-second trailer](https://marcusfooo.github.io/samsara/Samsara-Trailer.mp4) blends **Bronze Vanguard** and **Weight of the Bell** over staged, in-engine fights. The trailer uses a spectator camera and edited encounters.
+
+**Studio models** and **Studio sword** start enabled in Settings. Try toggling them to compare the textured and modular versions. Colored symbols identify slow, burn, poison, bash, blindness and stun.
+
 ## Playtest limits
 
 GitHub Pages serves the game. The host's browser runs the match. Keep its tab open and active. [PeerJS](https://peerjs.com/client/faq) provides signaling and WebRTC connects players directly. Play with trusted friends. Peers may see one another's network addresses and the connection can fail on restricted networks. There is no dedicated relay. Solo play needs no room.
 
 To reconnect, use the original browser profile and site address. If the host left, the host must reopen the room first. A host restart restores the latest checkpoint. Clearing browser storage removes that profile’s saved seat.
 
-This repository contains the playable distribution. [Third-party notices and sound credits](licenses.txt) apply to their respective assets.
+This repository contains the playable distribution. [Third-party notices and sound credits](https://marcusfooo.github.io/samsara/licenses.txt) apply to their respective assets.
