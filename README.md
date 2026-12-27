@@ -1,6 +1,6 @@
 # [Play Samsara](https://marcusfooo.github.io/samsara/)
 
-A cooperative fantasy arena for one to five players. Choose a Human, Beast or Elf, build a loadout in Waybell Tavern, then survive the arena. Each fifth wave brings the Bellkeeper.
+A cooperative fantasy arena for one to five players. Choose a Human, Beast or Elf, build a loadout in Waybell Tavern, then survive the arena. Each fifth wave brings the Bellkeeper. On every tenth wave the bell calls a Fairy King, Ice Elf, Poisoned Mushroom or Troot.
 
 **[Play in your browser](https://marcusfooo.github.io/samsara/) · [Browse race paths and spells](https://marcusfooo.github.io/samsara/Samsara-Catalogue.html) · [Credits](https://marcusfooo.github.io/samsara/licenses.txt)**
 
@@ -12,6 +12,25 @@ A cooperative fantasy arena for one to five players. Choose a Human, Beast or El
 4. Gather inside the glowing portal circle. Everyone presses **G**. Leave red crosshairs before artillery lands and sidestep sliding enemies.
 
 Use WASD to move, click to capture the mouse, hold either mouse button to attack, and press Space to jump. Use Q E R F and 1 2 for purchased spells. Hold the assigned key for Storm Thread. Press C in the tavern to reveal the next wave for everyone. Esc releases the mouse and opens the menu.
+
+## Read the pack
+
+The five creature shapes can each roll ten fighting styles. A full group of ten includes one of each. The scout scroll lists the mix before you enter.
+
+| Enemy | What to watch for | Counter |
+| --- | --- | --- |
+| Chaser | A direct pursuit ending with a lunge, bolt or poison cone | Keep moving across its aim. |
+| Jumper | A fixed orange landing circle | Run out before it lands. |
+| Slider | A broad lane across the ground | Sidestep or jump over the slide. |
+| Skirmisher | A shooter backing away between shots | Cut off its retreat. |
+| Turret | A square on the radar and artillery crosshairs | Leave the mark and close on the gun. |
+| Flanker | Twin hooks circling toward your side | Wait for the lunge, then cross its lane. |
+| Sniper | A long scope and a narrow firing line | Step across the line before the shot. |
+| Scatter | Five rays spreading outward | Back up and weave between the darts. |
+| Sentinel | A shield followed by two slam cones | Attack as its guard drops. |
+| Bomber | A lit keg and a growing ring | Escape the blast and strike during recovery. |
+
+Flank **Evasion** to bypass dodge, or **Plate** for full knockback. **Bone** speeds up below half health. Hit a casting **Ward** with a weapon for 20% extra damage.
 
 ## Playtest limits
 
