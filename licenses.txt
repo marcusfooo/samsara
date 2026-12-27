@@ -1,3 +1,5 @@
+Samsara 0.6 includes original four-view character and creature concepts made with OpenAI ImageGen, a project-designed modular sword, and textured meshes generated with Tripo Studio Smart Mesh. Studio models use custom runtime rigs and motion. All other hero and creature bodies use project-authored modular geometry.
+
 Original music for Samsara, generated with OpenAI Sound. The Waybell (tavern), Bells at a Sprint (combat), Black Bell (boss), and Gold in the Ash (wave clear). Soulfall is an original arrival effect generated with OpenAI Sound.
 
 Samsara voice and ambience credits

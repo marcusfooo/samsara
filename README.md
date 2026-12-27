@@ -1,6 +1,6 @@
 # [Play Samsara](https://marcusfooo.github.io/samsara/)
 
-**Playtest 0.5.1 · 1–5 players · Desktop browser with WebGL 2**
+**Playtest 0.6 · 1–5 players · Desktop browser with WebGL 2**
 
 You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through it with a spectral sword or shoot from a distance. After the fight, decide whether to take a body or stay a spirit all the way to Reaper.
 
@@ -12,6 +12,12 @@ You wake beside a bonfire as a Lost Soul. Fly over the first pack, cut through i
 2. For a party, share the game link and eight-character code privately. Friends choose **Join as player**. Keep the host tab active. Once everyone is in camp, the host presses **G** to lock the party and start a four-second countdown. Solo players also press **G**.
 3. Clear the first wave with your two weapon attacks. When the victory music plays, collect loot and gather all survivors on the glowing portal at the arena center. The party returns to Waybell Tavern together, or automatically after **20 seconds**. Fallen allies revive there.
 4. Press **B** to shop. When everyone is done, gather inside the tavern gate circle and each press **G**. Stay in the circle through the three-second countdown. Solo departs immediately.
+
+## New in 0.6
+
+**Studio models** and **Studio sword** start enabled in Settings. Compare them on the same character by toggling each option. The detailed models cover the Lost Soul, the four starting classes, Direwolf and Serpent. Evolved forms, tiny swarms and other monster families keep their own modular designs.
+
+Mint wings mark your followers. Blue shields mark allied followers, and red crosses identify hostile copies. Watch the reinforcements timer. A quiet arena can still have another pack due. The boss trailer uses staged AI fights with accelerated spell openings and adjusted health for the edit.
 
 ## Controls
 
@@ -38,7 +44,7 @@ In **Settings**, select a binding and press a key. If that key is in use, the bi
 
 | Merchant | What to try |
 | --- | --- |
-| Cinder, the ember spirit | Choose a class, spend race XP on evolution or fight your mirror for 35 orbs in 45 seconds. |
+| Cinder, the ember spirit | Choose a class, spend race XP on evolution or fight your mirror for 18 orbs in 45 seconds. |
 | Rime, the wizard | Learn attacks, infusions, mobility, summons, healing, buffs and ultimates. Healing Wave travels through allies and also heals you. |
 | Dr. Stitch | Improve your class weapons, chestplate, wings and seven attributes. |
 | Tikka | Buy automatic attacks, talents, auras and weapon effects. One **8-orb scout scroll** reveals the next wave to the entire party. |
